@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechSkills Nepal – IT Job Ready Training</title>
+  <meta name="description" content="TechSkills Nepal brings Australia's Job-Ready IT training to Kathmandu. Hands-on programs in IT support, data analytics, cybersecurity, app development and accounting.">
+  <meta name="theme-color" content="#05080f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header: floating glass bar ===== -->
+  <header class="top" id="top">
+    <div class="nav glass">
+      <a href="#home" class="logo" aria-label="TechSkills Nepal home">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <path d="M3 25 L11 12 L16 18 L21 8 L29 25 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="21" cy="8" r="2.6" fill="var(--red)"/>
+        </svg>
+        TechSkills<span>Nepal</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu">
+        <a href="#programs">Programs</a>
+        <a href="#why">Why TechSkills</a>
+        <a href="#bootcamps">Bootcamps</a>
+        <a href="#reviews">Success stories</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn small">Free career advice</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero: live network shaped like the Himalaya, linked to the world ===== -->
+    <section class="hero" id="home">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="hero-body">
+        <p class="badge"><i></i>Now enrolling in Kathmandu</p>
+        <h1 id="heroTitle">
+          <span class="line"><span>Learn locally.</span></span>
+          <span class="line"><span>Build a global</span></span>
+          <span class="line"><span>career.</span></span>
+        </h1>
+        <p class="lead hero-lead">Kickstart your career with TechSkills' Job-Ready program: Australia's hands-on IT training, now in Kathmandu, with real labs and mentors who work in the industry.</p>
+        <div class="actions hero-actions">
+          <a href="#contact" class="btn">Enrol now</a>
+          <a href="#programs" class="btn ghost">Explore programs</a>
+        </div>
+      </div>
+      <ul class="stats glass" aria-label="TechSkills at a glance">
+        <li><strong data-count="4.9" data-dec="1">4.9</strong><small>/5</small><span>Google rating</span></li>
+        <li><strong data-count="500">500</strong><small>+</small><span>Graduates</span></li>
+        <li><strong data-count="4">4</strong><span>Campuses, one curriculum</span></li>
+        <li><strong data-count="1">1</strong><small>week</small><span>Free trial before you enrol</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== Programs ===== -->
+    <section class="band" id="programs">
+      <div class="wrap">
+        <div class="head">
+          <h2>Find the right path with our IT Job Ready programs</h2>
+          <p class="lead">Five career pathways, each built around the tools employers use every day. Pick one to see what you'll learn.</p>
+        </div>
+        <div class="prog">
+          <ul class="prog-list" id="programList" role="tablist" aria-label="Programs"><!-- script.js --></ul>
+          <div class="prog-panel glass hud glow" id="programPanel" role="tabpanel" aria-live="polite"><!-- script.js --></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why TechSkills: bento grid ===== -->
+    <section class="band" id="why">
+      <div class="wrap">
+        <h2>More than training. Built for the workplace.</h2>
+        <div class="bento">
+          <article class="tile big-tile glass glow duo hud">
+            <img src="images/hero.jpg" alt="Two students working through code together on a laptop" loading="lazy">
+            <div class="tile-text">
+              <h3>Industry-grade labs</h3>
+              <p>Real servers, networking equipment and industry tools, open seven days a week.</p>
+            </div>
+          </article>
+          <article class="tile glass glow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+            <h3>Hands-on training</h3>
+            <p>Every session ends with something you built, fixed or configured yourself.</p>
+          </article>
+          <article class="tile glass glow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg>
+            <h3>Career-ready skills</h3>
+            <p>Ticketing, documentation and teamwork, practised alongside the technology.</p>
+          </article>
+          <article class="tile wide-tile glass glow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/><circle cx="12" cy="7" r="4"/></svg>
+            <div>
+              <h3>Career support</h3>
+              <p>Résumé reviews, interview practice and guidance until you land your first IT role.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Partners & employers: scrolling ribbons ===== -->
+    <section class="ribbons" id="partners" aria-label="Partners and employers">
+      <p class="ribbon-label wrap">Working with leading institutions</p>
+      <div class="marquee"><ul class="track">
+        <li>La Trobe University</li><li>Western Sydney University</li><li>AIBI Higher Education</li><li>Australian Catholic University</li><li>Crown Institute of Higher Education</li>
+      </ul></div>
+      <div class="marquee reverse"><ul class="track">
+        <li>Equinix</li><li>ASX</li><li>Unisys</li><li>I-MED Radiology Network</li><li>Bayside Council</li>
+      </ul></div>
+      <p class="ribbon-label wrap end">Where our graduates work now</p>
+    </section>
+
+    <!-- ===== Bootcamps ===== -->
+    <section class="band" id="bootcamps">
+      <div class="wrap split">
+        <div class="duo hud photo-wrap"><img class="photo" src="images/bootcamp.jpg" alt="A trainer presenting to a class of adult students" loading="lazy"></div>
+        <div>
+          <h2>Bootcamps, career sessions and practical workshops</h2>
+          <ul class="camps">
+            <li class="glass glow"><h3>Practical IT bootcamp</h3><p>Two days in the lab: set up a small office network and troubleshoot real faults.</p><span>Weekends</span></li>
+            <li class="glass glow"><h3>Career readiness session</h3><p>How hiring works in Nepal and abroad, and how to present your skills.</p><span>Weekday evenings</span></li>
+            <li class="glass glow"><h3>Student workshop</h3><p>Short, focused sessions on Power BI, Python and Microsoft 365 administration.</p><span>Monthly</span></li>
+          </ul>
+          <p class="note">Session timings are sample content.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Mentors ===== -->
+    <section class="band" id="mentors">
+      <div class="wrap split reverse">
+        <div class="duo hud photo-wrap"><img class="photo" src="images/mentor.jpg" alt="Three students laughing together around laptops" loading="lazy"></div>
+        <div>
+          <h2>Learn from people who work in the industry</h2>
+          <p class="lead">Our mentors are working IT, data and security professionals. They teach what they do every day, review your work like a team lead would, and stay in touch as you apply for roles.</p>
+          <a href="#contact" class="btn">Talk to a mentor</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Steps: a glowing circuit ===== -->
+    <section class="band" id="how">
+      <div class="wrap">
+        <h2>You don't get job-ready by watching. You get job-ready by doing.</h2>
+        <ol class="steps">
+          <li><h3>Practical training</h3><p>Learn the core skills in small, instructor-led classes.</p></li>
+          <li><h3>Industry practice</h3><p>Work through realistic tickets, projects and lab scenarios.</p></li>
+          <li><h3>Workplace readiness</h3><p>Build the habits and soft skills teams expect from day one.</p></li>
+          <li><h3>Career preparation</h3><p>Polish your résumé, rehearse interviews and start applying.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Reviews ===== -->
+    <section class="band" id="reviews">
+      <div class="wrap reviews">
+        <div class="rating">
+          <p class="big">4.9</p>
+          <p>out of 5 on Google, from students who were exactly where you are now.</p>
+          <a class="link" href="https://www.google.com/search?q=TechSkills+Institute+reviews">Read our Google reviews</a>
+        </div>
+        <ul class="slots">
+          <li class="glass">Add a real Google review here: the quote, the student's name and the role they landed.</li>
+          <li class="glass">Add a real Google review here.</li>
+          <li class="glass">Add a real Google review here.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Success CTA ===== -->
+    <section class="band cta">
+      <div class="wrap cta-card glass">
+        <h2>Your success story could be next.</h2>
+        <div>
+          <p class="lead">Join the 500+ graduates who turned training into careers in IT, data and security.</p>
+          <a href="#contact" class="btn">Book a free trial week</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Free trial + enquiry form ===== -->
+    <section class="band" id="contact">
+      <div class="wrap split top-align">
+        <div>
+          <h2>Experience TechSkills before you enrol</h2>
+          <p class="lead">Join a class free for one week. Meet the mentors, try the labs and decide with confidence.</p>
+          <div class="duo hud photo-wrap trial"><img class="photo" src="images/trial.jpg" alt="A student typing on a laptop" loading="lazy"></div>
+        </div>
+
+        <form class="form glass hud" id="enquiry" novalidate>
+          <h3>Book your free trial week</h3>
+          <label for="name">Full name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+          <label for="program">Program you're interested in</label>
+          <select id="program" name="program"></select>
+          <button class="btn" type="submit">Book my trial week</button>
+          <p class="msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="band foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <p class="logo">TechSkills<span>Nepal</span></p>
+        <p>Learn locally. Build a global career.</p>
+      </div>
+      <div class="foot-grid">
+        <div><h4>Kathmandu</h4><p>2nd Floor, Honda Showroom, Narayan Gopal Chowk, Ring Rd, Kathmandu 44600</p></div>
+        <div><h4>Sydney</h4><p>Suite 2, Level 2, 22 George Street, North Strathfield NSW 2137</p></div>
+        <div><h4>Melbourne</h4><p>Suite 4, Level 13, 55 Swanston Street, Melbourne VIC 3000</p></div>
+        <div><h4>Perth</h4><p>Level 2, Unit 12, 187–189 St Georges Terrace, Perth WA 6000</p></div>
+        <div>
+          <h4>Contact</h4>
+          <p><a href="mailto:info@techskills.institute">info@techskills.institute</a><br>Mon–Fri, 9:00am–5:00pm<br>Lab access 7 days a week</p>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <p><a href="https://facebook.com/TechSkills.Institute">Facebook</a><br><a href="https://linkedin.com/company/techskills-institute">LinkedIn</a><br><a href="https://instagram.com/techskills.institute">Instagram</a></p>
+        </div>
+      </div>
+      <div class="fine">
+        <p>© <span id="year"></span> TechSkills Pty Ltd. Practice site with sample content; photos from Unsplash.</p>
+        <p><a href="https://techskills.institute/terms-policy/">Terms</a> <a href="https://techskills.institute/refund-policy/">Refund policy</a> <a href="https://techskills.institute/faqs/">FAQs</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Motion libraries (the page still works if these fail to load) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
